@@ -1,7 +1,7 @@
 ## Exp 8: Reproducing an Image Using Prompts for Image Generation
 
-# Date :
-# Reg. No. 
+# Date :05-12-2026
+# Reg. No. 212225240005
 
 ## Aim:
 To demonstrate the ability of text-to-image generation tools to reproduce an existing image by crafting precise prompts. The goal is to identify key elements within the image and use these details to generate an image as close as possible to the original.
@@ -47,6 +47,59 @@ To demonstrate the ability of text-to-image generation tools to reproduce an exi
 2.	The Final Generated Image: The image created using your refined prompt.
 3.	Prompts Used: The text prompts created during the experiment.
 4.	Comparison Report: A report highlighting the differences and similarities between the original and generated images, along with any adjustments made to the prompt.
+
+# Output:
+# Prompts Used
+# Prompt 1 – Basic Prompt
+```
+Generate a beautiful landscape with mountains,
+trees, a river, and a sunset.
+```
+# Prompt 2 – Refined Prompt
+```
+Create a realistic landscape featuring tall purple
+mountains, a flowing river, green trees, and a
+beautiful golden sunset. Use natural lighting,
+detailed textures, and balanced composition.
+```
+# Prompt 3 – Advanced Prompt
+```
+Generate a highly realistic landscape photograph
+showing majestic purple mountains in the background,
+a peaceful river flowing through a green valley,
+beautiful trees along the riverbanks, and a warm
+golden sunset. Include realistic reflections,
+soft lighting, natural colors, detailed textures,
+and professional photographic composition.
+```
+# Image generation:
+# Original image 1:
+# Prompt:
+```
+A beautiful sunset on a beach.
+```
+<img width="359" height="200" alt="image" src="https://github.com/user-attachments/assets/9cfa01a1-368d-4d7f-9ef1-767a74eaa45f" />
+
+# Refined image:
+# Prompt:
+```
+A beautiful tropical beach during sunset, with a bright orange and pink sky, blue ocean waves, golden sunlight reflecting on the water, tall coconut palm trees along the shore, and a peaceful atmosphere. Highly realistic photography with natural lighting and detailed textures.
+```
+<img width="175" height="151" alt="image" src="https://github.com/user-attachments/assets/76922f55-d687-4b58-bdaf-756d1d7cecf7" />
+
+# Original image 2:
+# Prompt:
+```
+A cute kitten in a garden.
+```
+<img width="356" height="237" alt="image" src="https://github.com/user-attachments/assets/288855c9-7c09-4584-a36f-bb1238827a87" />
+
+# Refined image:
+# Prompt:
+```
+A cute grey and white fluffy kitten sitting on fresh green grass in a beautiful garden, surrounded by bright pink flowers. The kitten has big sparkling eyes, soft fur, and a natural expression. Bright daylight, realistic details, soft background blur, and professional wildlife photography style.
+```
+<img width="338" height="289" alt="image" src="https://github.com/user-attachments/assets/d2c1c44d-d890-449b-ab6e-3a8b9553cd07" />
 
 ## Conclusion:
 By using detailed and well-crafted prompts, text-to-image generation models can be effective in reproducing an image closely. The quality of the generated image depends on how accurately the prompt describes the image's key elements. The experiment demonstrates the importance of prompt refinement and iteration when working with AI tools to achieve desired outcomes. With practice, the model can generate images that closely match real-world visuals, which is useful for creative and practical applications.
